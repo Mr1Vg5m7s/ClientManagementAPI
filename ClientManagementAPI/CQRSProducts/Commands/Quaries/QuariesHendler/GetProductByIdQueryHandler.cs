@@ -7,7 +7,7 @@ namespace ClientManagementAPI_My.CQRSProducts.Commands.Quaries.QuariesHendler
 {
    public class GetProductByIdQueryHandler : IRequestHandler<GetProductByIdQuery, ProductResponseDto>
     {
-        private readonly ApplicationDbContext _context;
+        private readonly ApplicationDbContext _context; 
         private readonly ProductsRepository _repository;
 
         public GetProductByIdQueryHandler(ApplicationDbContext context, 
